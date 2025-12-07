@@ -1,6 +1,6 @@
 **TUB-BOT**
 ***
-Integrantes:
+**Integrantes:**
 
 - Juan José Alemán Martínez
 - Samuel Alejandro Bulla Fiquitiva
