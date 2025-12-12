@@ -52,3 +52,5 @@ En conjunto, el proyecto propone una solución tecnológica práctica, de bajo c
 ## **Imagen**
 
 ## **Vídeo**
+
+https://www.youtube.com/watch?v=JtNIK27rbhg
