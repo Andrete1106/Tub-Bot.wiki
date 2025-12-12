@@ -6,7 +6,7 @@
 - Ricardo Javier Rivas Sabogal
 - Luis Armando Berrocal Estrada
 - Andrés David Hincapié Álvarez
-- Camilo Andrés Triana
+- Camilo Andrés Triana Ortiz
 ***
 ## **Descripción y/o Introducción**
 
