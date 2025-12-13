@@ -49,7 +49,11 @@ En conjunto, el proyecto propone una solución tecnológica práctica, de bajo c
 ***
 ## **Poster**
 
+<img width="1587" height="2245" alt="Poster Tub-Bot" src="https://github.com/user-attachments/assets/26905ae0-0937-4d10-ad1b-4fdbfdbc02db" />
+
 ## **Imagen**
+
+<img width="3780" height="1890" alt="Imagen Banner Tub-Bot" src="https://github.com/user-attachments/assets/c74f2659-732f-4c80-8392-b14bdda00e24" />
 
 ## **Vídeo**
 
